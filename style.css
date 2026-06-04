@@ -1,0 +1,38 @@
+* {
+    font-family: sans-serif;
+
+}
+
+table {
+    border-collapse: collapse;
+    text-align: left;
+
+}
+
+table .itemQuantity, .itemPrice, .itemTotalCost, #totalCost {
+    text-align: right;
+
+}
+
+
+td, th {
+    border-style: solid;
+    border-color: #888;
+    border-width: 1px;
+    padding: 10px;
+
+}
+
+.bold {
+    font-weight: 900;
+}
+
+.normal {
+    font-weight: normal;
+}
+
+.error {
+    color: red;
+    font-size: 0.9em;
+    margin-top: 5px;
+}
