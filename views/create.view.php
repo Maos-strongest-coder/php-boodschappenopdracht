@@ -9,7 +9,7 @@
             <label for="name">Name:</label>
             <input type="text" id="name" name="name" required>
             <?php if (isset($errors['name'])): ?>
-                <p class="error"><?php echo $errors['name'] ?></p>
+                <p class="error"><?= $errors['name'] ?></p>
             <?php endif; ?>
             <br>
         </div>
@@ -17,7 +17,7 @@
             <label for="quantity">Quantity:</label>
             <input type="number" id="quantity" name="quantity" min="1" value="1" step="1" required>
             <?php if (isset($errors['quantity'])): ?>
-                <p class="error"><?php echo $errors['quantity'] ?></p>
+                <p class="error"><?= $errors['quantity'] ?></p>
             <?php endif; ?>
             <br>
         </div>
@@ -25,7 +25,7 @@
             <label for="item_price">Item price:</label>
             <input type="number" id="item_price" name="price" min="0" step="0.01" placeholder="0.00" required>
             <?php if (isset($errors['price'])): ?>
-                <p class="error"><?php echo $errors['price'] ?></p>
+                <p class="error"><?= $errors['price'] ?></p>
             <?php endif; ?> 
             <br>
         </div>
